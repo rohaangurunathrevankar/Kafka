@@ -1,5 +1,6 @@
 from confluent_kafka import Consumer
 
+
 class ConsumerClass:
     def __init__(self,bootstrap_server,topic,group_id):
         self.bootstrap_server=bootstrap_server
